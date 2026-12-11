@@ -1,0 +1,8 @@
+# d72a-c29c65
+bin/
+*.user
+.DS_Store
+*.log
+obj/
+node_modules/
+# vyf3-176d
