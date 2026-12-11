@@ -1,0 +1,15 @@
+{
+  "build": "d72a-c29c65",
+  "stack": [
+    "javascript",
+    "csharp",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 586,
+  "rev": "gas7-afec"
+}
